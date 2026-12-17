@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Local video experiment (large, Mac-specific)
+localvideo.nosync/
+
+# Build outputs / generated files
+tools/.bin/
+out/
+audio/
+
+# Video clips: too big for git, share via iCloud Drive / Google Drive
+clips/**/*.mp4
+clips/**/*.mov
+
+# Personal Claude settings
+.claude/settings.local.json

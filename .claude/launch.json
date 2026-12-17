@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "reel-studio",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": ["tools/server.py"],
+      "port": 8765
+    }
+  ]
+}

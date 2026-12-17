@@ -1,0 +1,32 @@
+{
+  "id": "ep01",
+  "title": "Good Night!",
+  "music": "lullaby",
+  "scenes": [
+    {
+      "char": "pittu",
+      "camera": "slowzoom",
+      "effects": ["fireflies", "lantern"],
+      "lines": [
+        { "say": "उफ़्फ़... पूरी रात पढ़ाई की!", "sub": "उफ़्फ़... पूरी रात पढ़ाई की!" }
+      ]
+    },
+    {
+      "char": "chandni",
+      "camera": "punch",
+      "effects": ["fireflies", "lantern"],
+      "lines": [
+        { "say": "हवे सूई जा, दीकरी!", "sub": "हवे सूई जा, दीकरी!" }
+      ]
+    },
+    {
+      "char": "pittu",
+      "camera": "punch",
+      "effects": ["sunrise", "fireflies"],
+      "tail": 1.3,
+      "lines": [
+        { "say": "गुड नाइट!", "sub": "गुड नाइट! 😴" }
+      ]
+    }
+  ]
+}

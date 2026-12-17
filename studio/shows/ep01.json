@@ -1,0 +1,32 @@
+{
+  "id": "ep01",
+  "title": "Good Night! (Pittu demo)",
+  "duration": 9.6,
+  "cast": { "pittu": { "x": 540, "y": 1350, "scale": 1.15 } },
+  "lines": [
+    { "char": "pittu", "t": 2.1, "say": "उफ़्फ़... पूरी रात पढ़ाई की!", "sub": "उफ़्फ़... पूरी रात पढ़ाई की!" },
+    { "char": "pittu", "t": 6.7, "say": "गुड नाइट!", "sub": "गुड नाइट! 😴" }
+  ],
+  "events": [
+    { "t": 0.0, "char": "pittu", "face": "neutral" },
+    { "t": 0.4, "char": "pittu", "do": "hop", "dur": 0.8 },
+    { "t": 0.7, "char": "pittu", "face": "happy" },
+    { "t": 0.9, "char": "pittu", "do": "wave", "dur": 1.2 },
+    { "t": 2.0, "char": "pittu", "face": "tired" },
+    { "t": 2.1, "char": "pittu", "do": "shake", "dur": 0.9 },
+    { "t": 3.7, "sky": "dawn", "dur": 3.5 },
+    { "t": 4.0, "char": "pittu", "face": "shocked" },
+    { "t": 4.0, "char": "pittu", "do": "jump", "dur": 1.2 },
+    { "t": 4.15, "char": "pittu", "do": "flap", "dur": 0.6 },
+    { "t": 5.3, "char": "pittu", "face": "sleepy" },
+    { "t": 5.4, "char": "pittu", "do": "yawn", "dur": 1.3 },
+    { "t": 6.7, "char": "pittu", "face": "happy" },
+    { "t": 6.7, "char": "pittu", "do": "waveL", "dur": 1.0 },
+    { "t": 7.8, "char": "pittu", "face": "asleep" },
+    { "t": 7.8, "char": "pittu", "do": "tilt", "dur": 2.5 },
+    { "t": 0.0, "cam": { "zoom": 1.0, "y": 0 } },
+    { "t": 1.9, "cam": { "zoom": 1.35, "y": -330 } },
+    { "t": 3.8, "cam": { "zoom": 1.0, "y": 0 } },
+    { "t": 6.5, "cam": { "zoom": 1.3, "y": -300 } }
+  ]
+}

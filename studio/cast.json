@@ -1,0 +1,70 @@
+{
+  "_note": "Look + voice of each code-drawn character. Colours are hex. voice.rate = speaking speed for the Mac 'say' voice, voice.pitch = pitch shift in the studio.",
+  "pittu": {
+    "name": "पिट्टू", "tag": "#ff8fb1",
+    "voice": { "rate": 190, "pitch": 1.32 },
+    "body": "#c99a68", "bodyLight": "#ecd3ae", "bodyDark": "#9c6f45", "furLine": "rgba(120,80,45,.35)",
+    "belly": "#efdcc0", "bellyLight": "#fff6e8", "bellyMark": "rgba(170,120,75,.35)",
+    "face": "#f4e6cf", "faceLight": "#fffaf0", "lid": "#e9d4b4", "lidLine": "#5a3a22",
+    "wing": "#9c6f45", "wingLight": "#c99a68", "wingLine": "rgba(80,50,25,.45)",
+    "eyeRing": "#5a3a22", "iris": "#f0a12e", "irisLight": "#ffd98a", "irisDark": "#b8640f", "eyeSize": 1.0,
+    "brow": "#a4774c", "browLight": "#d9b68a",
+    "beak": "#e8892c", "beakLight": "#ffc670", "beakDark": "#c46a1e",
+    "feet": "#e9a3a3",
+    "scarf": "#d23a33", "scarfDark": "#9e2420",
+    "lashes": true, "bindi": true, "flower": true
+  },
+  "chandni": {
+    "name": "मम्मी चांदनी", "tag": "#d6a4ff",
+    "voice": { "rate": 180, "pitch": 1.08 },
+    "body": "#a585c9", "bodyLight": "#d6c2ec", "bodyDark": "#76589c", "furLine": "rgba(80,50,110,.3)",
+    "belly": "#e6dcef", "bellyLight": "#fbf7ff", "bellyMark": "rgba(120,90,160,.3)",
+    "face": "#efe6f4", "faceLight": "#ffffff", "lid": "#d9c8ea", "lidLine": "#3e2a55",
+    "wing": "#76589c", "wingLight": "#a585c9", "wingLine": "rgba(50,30,80,.4)",
+    "eyeRing": "#2a1a30", "iris": "#f3c21c", "irisLight": "#ffe680", "irisDark": "#b88a0a", "eyeSize": 0.88,
+    "brow": "#5b3f80", "browLight": "#a585c9",
+    "beak": "#8a8a92", "beakLight": "#c9c9d2", "beakDark": "#66666e",
+    "feet": "#c9a24a",
+    "saree": "#8e2a6e", "sareeBorder": "#e2b23c",
+    "lashes": true, "bindi": true, "moonMark": true, "pearls": true
+  },
+  "uday": {
+    "name": "पापा उदय", "tag": "#8fc7ff",
+    "voice": { "rate": 205, "pitch": 0.78 },
+    "body": "#9a6a42", "bodyLight": "#c89a6a", "bodyDark": "#6e4526", "furLine": "rgba(60,35,15,.35)",
+    "belly": "#dcc3a0", "bellyLight": "#f2e2c8", "bellyMark": "rgba(110,70,35,.35)",
+    "face": "#e8d6bc", "faceLight": "#f8eedc", "lid": "#b88a5a", "lidLine": "#3a2410",
+    "wing": "#6e4526", "wingLight": "#9a6a42", "wingLine": "rgba(40,20,5,.45)",
+    "eyeRing": "#2a1a0a", "iris": "#f4c21e", "irisLight": "#ffe27a", "irisDark": "#b8880a", "eyeSize": 0.85,
+    "brow": "#5a3418", "browLight": "#8a5a32",
+    "beak": "#8a8070", "beakLight": "#bdb3a2", "beakDark": "#605848",
+    "feet": "#c9a24a",
+    "tie": "#2c4f8f"
+  },
+  "dada": {
+    "name": "घूबड़ दादा", "tag": "#f4d28a",
+    "voice": { "rate": 150, "pitch": 0.84 },
+    "body": "#cbb89c", "bodyLight": "#efe4d2", "bodyDark": "#9c8668", "furLine": "rgba(90,70,45,.35)",
+    "belly": "#f1e8da", "bellyLight": "#fffaf2", "bellyMark": "rgba(130,110,80,.35)",
+    "face": "#f4ece0", "faceLight": "#ffffff", "lid": "#e2d4bf", "lidLine": "#4a3a28",
+    "wing": "#9c8668", "wingLight": "#cbb89c", "wingLine": "rgba(60,45,25,.45)",
+    "eyeRing": "#3a2a18", "iris": "#e8a030", "irisLight": "#ffd27a", "irisDark": "#a8661a", "eyeSize": 0.6,
+    "brow": "#f6f2ea", "browLight": "#ffffff",
+    "beak": "#d9922e", "beakLight": "#f4c070", "beakDark": "#a86a1a",
+    "feet": "#d9a24a",
+    "glasses": "#b8902e", "shawl": "#8e2a32", "shawlBorder": "#d9a84a"
+  },
+  "kabootar": {
+    "name": "कबूतर काका", "tag": "#9fe3b0",
+    "voice": { "rate": 215, "pitch": 0.92 },
+    "body": "#8b94a3", "bodyLight": "#b9c0cc", "bodyDark": "#5e6676", "furLine": "rgba(40,50,70,.3)",
+    "belly": "#9aa3b2", "bellyLight": "#c2c8d2", "bellyMark": "rgba(60,70,90,.3)",
+    "face": "#a3abb8", "faceLight": "#c8ced8", "lid": "#8b94a3", "lidLine": "#2a303a",
+    "wing": "#5e6676", "wingLight": "#8b94a3", "wingLine": "rgba(30,35,50,.5)",
+    "eyeRing": "#2a1a10", "iris": "#f08a2a", "irisLight": "#ffc070", "irisDark": "#b85a10", "eyeSize": 0.6,
+    "brow": "#3a404c", "browLight": "#6e7686",
+    "beak": "#5a5a62", "beakLight": "#9a9aa4", "beakDark": "#3a3a40",
+    "feet": "#d98a8a",
+    "vest": "#f1ede2", "lungi": "#8fb0d8"
+  }
+}
