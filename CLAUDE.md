@@ -53,6 +53,6 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
   `swiftc -O tools/encode.swift -o tools/.bin/encode`
 
 ## Next steps
-1. **Video making is on hold** (user's decision, 19 Dec 2026). First finalise the stories.
+1. Stories were finalised first (19 Dec 2026). Videos can now be made.
 2. Stories approved and decided: Hindi, family comedy. Prompts written in `PROMPTS_MONTH1.md`. The user may use **Meta Muse Video** (they say it makes good videos); Kling and Higgsfield work as backup.
 3. The user makes the key images K1–K5 (`chars/keys/`), then the shots (`clips/epNN/`). Claude does the editing: title card, subtitles, ending, music.
