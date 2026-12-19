@@ -1,0 +1,18 @@
+{
+  "source": "nahi-sona-full-reel.mp4",
+  "output": "out/nahi-sona-v2.mp4",
+  "segments": [
+    {"from": 11.0, "to": 12.2, "note": "HOOK: Pittu's bum sticking out of the leaves"},
+    {"from": 0.35, "to": 7.1,  "note": "Mummy: so jao / Pittu: nahi sona, runs"},
+    {"from": 7.1,  "to": 12.4, "note": "chase, dive into leaves, bum wiggle"},
+    {"from": 15.1, "to": 20.4, "note": "Mummy's sweet trick, Pittu zooms into nest"},
+    {"from": 23.1, "to": 26.75,"note": "fake snore, one-eye peek, line - LOOP back to hook"}
+  ],
+  "sfx": [
+    {"at": 0.05,  "type": "boing",  "gain": 0.4},
+    {"at": 11.15, "type": "poof",   "gain": 0.3},
+    {"at": 11.85, "type": "boing",  "gain": 0.3},
+    {"at": 17.3,  "type": "whoosh", "gain": 0.25},
+    {"at": 20.3,  "type": "ting",   "gain": 0.3}
+  ]
+}

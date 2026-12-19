@@ -44,6 +44,8 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 | `RESEARCH_INSTAGRAM.md` | Study of competitor reels and the tools people use |
 | `PRODUCTION_PLAN.md` | The first plan (older) |
 | `clips/epNN/` | Put clips downloaded from Kling/Higgsfield here |
+| `tools/recut.swift` + `edits/*.json` | Re-cut a Muse/Kling reel from an edit list (segments) and mix in a sound-effects track. Build: `swiftc -O tools/recut.swift -o tools/.bin/recut`. Run: `tools/.bin/recut edits/X.json sfx.wav .` |
+| `tools/sfx.py` | Synthesises cartoon sound effects (boing, poof, whoosh, ting) at the times in the edit list. Needs numpy (not in `/usr/bin/python3`) |
 | `tools/encode.swift` | AVFoundation encoder: JPEG frames (f00000.jpg…) plus an optional audio.wav become a 1080×1920 MP4 |
 | `tools/server.py`, `tools/make_voices.py`, `studio/` | Old code-animation studio (macOS `say` voices, canvas export) |
 
