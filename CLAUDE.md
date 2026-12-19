@@ -35,7 +35,8 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 ## Files
 | File / folder | What it is |
 |---|---|
-| `PILOT_REELS.md` | **Main working doc.** Series rules, 3 pilot scripts with Kling prompts, captions, hashtags, posting plan |
+| `CONTENT_PLAN_MONTH1.md` | **Current plan.** Month 1: 8 kid-friendly reels (stories, format, calendar, kids-content rules) |
+| `PILOT_REELS.md` | Earlier 3-pilot doc. Series rules, 3 pilot scripts with Kling prompts, captions, hashtags, posting plan |
 | `FLOW_PROMPTS.md` | Style block and Character blocks. Paste them word for word in every prompt |
 | `RESEARCH_INSTAGRAM.md` | Study of competitor reels and the tools people use |
 | `PRODUCTION_PLAN.md` | The first plan (older) |
@@ -49,6 +50,6 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
   `swiftc -O tools/encode.swift -o tools/.bin/encode`
 
 ## Next steps
-1. The user generates Pilot 1 (3 shots) in Kling and puts the clips in `clips/ep01/`.
-2. Claude joins the clips and adds the title card, Hindi subtitles and background music in code, then exports a 9:16 MP4.
-3. Then Pilots 2 and 3, and posting.
+1. **Video making is on hold** (user's decision, 19 Dec 2026). First finalise the stories.
+2. The user reviews `CONTENT_PLAN_MONTH1.md` and decides: story changes, language, YouTube "Made for Kids" or not, the firefly character.
+3. After approval: write Kling/Higgsfield shot prompts for the 8 reels, then generate and edit them.
