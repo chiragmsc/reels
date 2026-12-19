@@ -38,6 +38,7 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 ## Files
 | File / folder | What it is |
 |---|---|
+| `episodes/epNN-*.md` | **One complete episode per file**: story, beats, Hindi dialogue, repeat-watch hook/loop, Muse prompts, editing notes. The user wants to finish **one episode at a time** before starting the next |
 | `PROMPTS_MONTH1.md` | **Video prompts** for the 8 reels (Muse Video / Kling / Higgsfield), key images K1–K5, Style+Lock block, voices |
 | `CONTENT_PLAN_MONTH1.md` | **Current plan.** Month 1: 8 kid-friendly reels (stories, format, calendar, kids-content rules) |
 | `PILOT_REELS.md` | Earlier 3-pilot doc. Series rules, 3 pilot scripts with Kling prompts, captions, hashtags, posting plan |
