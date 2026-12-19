@@ -37,6 +37,7 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 ## Files
 | File / folder | What it is |
 |---|---|
+| `PROMPTS_MONTH1.md` | **Video prompts** for the 8 reels (Muse Video / Kling / Higgsfield), key images K1–K5, Style+Lock block, voices |
 | `CONTENT_PLAN_MONTH1.md` | **Current plan.** Month 1: 8 kid-friendly reels (stories, format, calendar, kids-content rules) |
 | `PILOT_REELS.md` | Earlier 3-pilot doc. Series rules, 3 pilot scripts with Kling prompts, captions, hashtags, posting plan |
 | `FLOW_PROMPTS.md` | Style block and Character blocks. Paste them word for word in every prompt |
@@ -53,5 +54,5 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 
 ## Next steps
 1. **Video making is on hold** (user's decision, 19 Dec 2026). First finalise the stories.
-2. Language (Hindi) and audience (family comedy) are decided. Waiting for the user's final approval of the 8 stories in `CONTENT_PLAN_MONTH1.md`.
-3. After approval: write Kling/Higgsfield shot prompts for the 8 reels, then generate and edit them.
+2. Stories approved and decided: Hindi, family comedy. Prompts written in `PROMPTS_MONTH1.md`. The user may use **Meta Muse Video** (they say it makes good videos); Kling and Higgsfield work as backup.
+3. The user makes the key images K1–K5 (`chars/keys/`), then the shots (`clips/epNN/`). Claude does the editing: title card, subtitles, ending, music.
