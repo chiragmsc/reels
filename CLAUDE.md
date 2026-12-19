@@ -3,6 +3,7 @@
 The project makes short AI cartoon reels for Instagram Reels, YouTube Shorts and Facebook Reels.
 - **Current series:** "Ullu Parivaar" (Series B), an Indian owl family.
 - **Language with the user:** they write in Gujarati or Gujlish (Gujarati in Latin script). Reply in Gujlish.
+- **Audience: family comedy** that kids and parents both enjoy. On YouTube choose "Not made for kids". The stories stay fully kid-safe.
 - **Reel language: Hindi only** (user's decision, 19 Dec 2026). No Gujarati words in dialogue.
 - **Two Macs:** this project is shared between 2 Macs with **git**.
   - Before starting work: `git pull`. When done: commit and `git push`.
@@ -52,5 +53,5 @@ The original WhatsApp images are in the root folder. `chars/` has the renamed co
 
 ## Next steps
 1. **Video making is on hold** (user's decision, 19 Dec 2026). First finalise the stories.
-2. The user reviews `CONTENT_PLAN_MONTH1.md` and decides: story changes, language, YouTube "Made for Kids" or not, the firefly character.
+2. Language (Hindi) and audience (family comedy) are decided. Waiting for the user's final approval of the 8 stories in `CONTENT_PLAN_MONTH1.md`.
 3. After approval: write Kling/Higgsfield shot prompts for the 8 reels, then generate and edit them.

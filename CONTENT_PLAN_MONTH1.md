@@ -156,8 +156,9 @@
 
 ## Kids content: platform rules (important)
 - **YouTube:**
-  - Kids content must be marked **"Made for Kids"**. That turns comments off and limits personalised ads, which means less income.
-  - Alternative: a **family-comedy** angle (kids and parents both enjoy it), marked "Not made for kids". The stories must still be completely safe.
+  - **Decided: family comedy.** On upload, choose **"No, it's not made for kids"**, so comments and normal ads stay on.
+  - So titles, captions and thumbnails should be written for the **whole family** ("Aapke ghar mein bhi aisa hota hai? 😄", "Does this happen in your home too?"), not for kids only. Avoid words like "for kids", "nursery" and "bachchon ke liye" (for kids).
+  - The stories stay completely safe, as written above.
   - Decide this before the first upload.
 - **Instagram and Facebook:** the users are 13+, so the audience is parents who show the reels to their kids. Write captions for parents, for example "Aapke ghar mein bhi aisa hota hai? 😄" ("Does this happen in your home too?").
 - **AI label:** turn on "AI-generated" on every platform.
@@ -165,5 +166,5 @@
 ## Decisions needed before we make videos
 1. Is the version 2 story list OK? Which reels should change?
 2. ~~Language~~ **Decided: Hindi only.**
-3. YouTube: "Made for Kids" or family comedy?
+3. ~~YouTube~~ **Decided: family comedy** ("Not made for kids").
 4. New props or elements needed: the swing (Reel 3), fireflies (Reels 2 and 8), the cake (Reel 8). Prompts can handle these. No new character images are needed.
