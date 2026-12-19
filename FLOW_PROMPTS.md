@@ -24,7 +24,7 @@ Pittu: a tiny round fluffy baby owl girl, light tan and cream feathers, huge shi
 
 **Mummy Chandni (mother owl)**
 ```
-Mummy Chandni: a graceful lavender-purple mother owl, cream face, big golden-yellow eyes with eyelashes, gold crescent moon mark and red bindi on her forehead, small gold nose ring, pearl necklace, magenta silk saree with golden border, gold bangles, holds a clay kulhad cup of steaming chai. Sweet but strict Indian mom. Voice: warm Indian woman, slightly sing-song, speaks Hindi with a Gujarati accent.
+Mummy Chandni: a graceful lavender-purple mother owl, cream face, big golden-yellow eyes with eyelashes, gold crescent moon mark and red bindi on her forehead, small gold nose ring, pearl necklace, magenta silk saree with golden border, gold bangles, holds a clay kulhad cup of steaming chai. Sweet but strict Indian mom. Voice: warm Indian woman, slightly sing-song, speaks Hindi.
 ```
 
 **Papa Uday (father owl)**
@@ -55,7 +55,7 @@ Pittu sits on the neem branch next to an open school book and a pencil, looking 
 **Shot 2: Mummy arrives with chai** (ingredients: chandni.jpg, pittu.jpg)
 ```
 [Style block] [Mummy Chandni block] [Pittu block]
-Mummy Chandni lands softly on the branch beside Pittu holding her steaming kulhad chai. She raises one eyebrow, gives a loving but strict look, gently pats Pittu's head with her wing and says in a Gujarati-accented Hindi: "हवे सूई जा, दीकरी!" (pronounced: "Have sui ja, dikri!" meaning "Now go to sleep, daughter!"). Pittu pouts and nods sleepily. Two-shot, warm lantern light on their faces. Sound: crickets, chai sip, soft lullaby.
+Mummy Chandni lands softly on the branch beside Pittu holding her steaming kulhad chai. She raises one eyebrow, gives a loving but strict look, gently pats Pittu's head with her wing and says in Hindi: "बेटा, अब सो जाओ!" (pronounced: "Beta, ab so jao!" meaning "Child, go to sleep now!"). Pittu pouts and nods sleepily. Two-shot, warm lantern light on their faces. Sound: crickets, chai sip, soft lullaby.
 ```
 
 **Shot 3: The sun comes up, "Good night!"** (ingredients: pittu.jpg)
@@ -90,7 +90,7 @@ Kabootar Kaka leans toward the camera, looks left and right suspiciously, raises
 
 ## Tips for better results
 - **Keep each shot to one action and one line.** Veo handles short, clear dialogue best (under ~10 words).
-- **Write Hindi in Devanagari and add the pronunciation in brackets,** as above. This helps the voice say it correctly. Gujarati words especially need the pronunciation.
+- **Write Hindi in Devanagari and add the pronunciation in brackets,** as above. This helps the voice say it correctly.
 - **If a character's face or outfit changes,** upload the character image again as an ingredient and paste the character block again without changing any words.
 - **If the voice changes between clips,** describe it the same way every time. You can also generate the voice once and use **Extend** from that clip so the next shot continues from it.
 - **Add "AI info" / AI-generated labels** when posting on Instagram, YouTube and Facebook.

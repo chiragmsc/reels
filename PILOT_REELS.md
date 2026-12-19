@@ -14,7 +14,7 @@ In the owl world, **night is day.** The family wakes at night: Pittu goes to sch
 | Character | Personality | Catchphrase (Hindi) |
 |---|---|---|
 | Pittu | Innocent but naughty, asks questions | "पर क्यों?" (*Par kyun?*, "But why?") |
-| Mummy Chandni | Sweet but strict, always holding chai | "दीकरी, हवे सूई जा!" (*Dikri, have sui ja!*, "Daughter, go to sleep now!") |
+| Mummy Chandni | Sweet but strict, always holding chai | "बेटा, अब सो जाओ!" (*Beta, ab so jao!*, "Child, go to sleep now!") |
 | Papa Uday | Tired, deadpan, night shift | "चलो... ऑफ़िस।" (*Chalo... office.*, "Well... off to the office.") |
 | Ghoobad Dada | Old stories, half asleep | "हमारे ज़माने में..." (*Hamare zamane mein...*, "Back in our day...") |
 | Kabootar Kaka | Gossipy neighbour, a day bird | "पता है क्या हुआ?" (*Pata hai kya hua?*, "Do you know what happened?") |
@@ -49,7 +49,7 @@ Pittu sits on the neem branch at night beside an open school book, studying with
 
 **Shot 2** (elements: chandni.jpg + pittu.jpg)
 ```
-Mummy Chandni lands beside Pittu holding a steaming kulhad of chai, raises one eyebrow, pats Pittu's head with her wing and says lovingly but strictly in Gujarati-accented Hindi: "दीकरी, हवे सूई जा!" (Dikri, have sui ja!). Pittu pouts and nods. Two-shot, warm lantern light. Sound: crickets, chai sip.
+Mummy Chandni lands beside Pittu holding a steaming kulhad of chai, raises one eyebrow, pats Pittu's head with her wing and says lovingly but strictly in Hindi: "बेटा, अब सो जाओ!" (Beta, ab so jao!). Pittu pouts and nods. Two-shot, warm lantern light. Sound: crickets, chai sip.
 ```
 
 **Shot 3** (start frame: pittu.jpg)

@@ -38,7 +38,7 @@
 - **Type:** ziid
 - **Characters:** Pittu, Mummy
 - **Story:**
-  1. The sun rises and Mummy says, "Dikri, have sui ja!" ("Daughter, go to sleep now!")
+  1. The sun rises and Mummy says, "Beta, ab so jao!" ("Child, go to sleep now!")
   2. Pittu stamps her foot: "Nahi sona! Khelna hai!" ("I won't sleep! I want to play!") She runs around the branch, and Mummy chases her with her chai.
   3. Pittu hides inside a pile of leaves, but her tail sticks out. 😄
   4. **Twist:** Mummy says loudly, "Jo pehle soyega, usko kal extra mithai!" ("Whoever sleeps first gets an extra sweet tomorrow!")
@@ -164,6 +164,6 @@
 
 ## Decisions needed before we make videos
 1. Is the version 2 story list OK? Which reels should change?
-2. Language: only Hindi, or Hindi with a few Gujarati words?
+2. ~~Language~~ **Decided: Hindi only.**
 3. YouTube: "Made for Kids" or family comedy?
 4. New props or elements needed: the swing (Reel 3), fireflies (Reels 2 and 8), the cake (Reel 8). Prompts can handle these. No new character images are needed.

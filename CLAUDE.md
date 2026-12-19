@@ -3,6 +3,7 @@
 The project makes short AI cartoon reels for Instagram Reels, YouTube Shorts and Facebook Reels.
 - **Current series:** "Ullu Parivaar" (Series B), an Indian owl family.
 - **Language with the user:** they write in Gujarati or Gujlish (Gujarati in Latin script). Reply in Gujlish.
+- **Reel language: Hindi only** (user's decision, 19 Dec 2026). No Gujarati words in dialogue.
 - **Two Macs:** this project is shared between 2 Macs with **git**.
   - Before starting work: `git pull`. When done: commit and `git push`.
   - Video clips (`clips/**/*.mp4`) are not in git. Share them through iCloud Drive or AirDrop.
@@ -12,7 +13,7 @@ The project makes short AI cartoon reels for Instagram Reels, YouTube Shorts and
 | File | Character | Personality | Catchphrase |
 |---|---|---|---|
 | pittu.jpg | Pittu (daughter, baby owl) | Innocent, naughty | "पर क्यों?" (*Par kyun?*) |
-| chandni.jpg | Mummy Chandni | Sweet but strict, always has chai, Gujarati accent | "दीकरी, हवे सूई जा!" (*Dikri, have sui ja!*) |
+| chandni.jpg | Mummy Chandni | Sweet but strict, always has chai | "बेटा, अब सो जाओ!" (*Beta, ab so jao!*) |
 | uday.jpg | Papa Uday | Tired, deadpan, works the night shift | "चलो... ऑफ़िस।" (*Chalo... office.*) |
 | dada.jpg | Ghoobad Dada | Old stories, falls asleep mid-sentence | "हमारे ज़माने में..." (*Hamare zamane mein...*) |
 | kabootar.jpg | Kabootar Kaka (pigeon neighbour) | Gossip, a day bird | "पता है क्या हुआ?" (*Pata hai kya hua?*) |
