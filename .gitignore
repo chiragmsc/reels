@@ -15,3 +15,7 @@ clips/**/*.mov
 
 # Personal Claude settings
 .claude/settings.local.json
+
+# Any video file anywhere (share via iCloud/AirDrop)
+*.mp4
+*.mov
